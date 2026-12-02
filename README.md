@@ -1,6 +1,6 @@
 # Sim City Redone
 
-**Version 1.0** · SNES · By RetchERezzed
+**Version 1.1** · SNES · By RetchERezzed
 
 An expansion for SimCity (USA) that widens the build bar from two columns to three and adds eight new tools: new buildings, new power plants, land shaping and a tile query, while keeping the original simulation, scenarios, gifts, disasters, music and saves
 
@@ -43,8 +43,13 @@ The cleaner the power, the more it costs per unit; Bus Depot and Hospital cost t
 ## Installation
 
 1. Get your own original ROM: SimCity (USA), headerless, CRC32 `8AEDD3A1` (remove a 512-byte copier header first if it has one)
-2. Apply `SimCityRedone_v1.0.ips` with Floating IPS or Rom Patcher JS
-3. Check the patched ROM is CRC32 `47ADCB47` (1 MB) and play it in any SNES emulator
+2. Apply `SimCityRedone_v1.1.ips` with Floating IPS or Rom Patcher JS
+3. Check the patched ROM is CRC32 `542FFA59` (1 MB) and play it in any SNES emulator
+
+## Changes
+
+- **v1.1**; fixed the flashing "no power" bolt on the new buildings (power plants never show it; Hospital, School and Bus Depot show it only when unpowered); Wind Farms and Gas Power count as power plants on City Overview and for the advisor
+- **v1.0**; first release
 
 ## Good to know
 
