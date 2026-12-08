@@ -44,11 +44,11 @@ The cleaner the power, the more it costs per unit; Bus Depot and Hospital cost t
 
 1. Get your own original ROM: SimCity (USA), headerless, CRC32 `8AEDD3A1` (remove a 512-byte copier header first if it has one)
 2. Apply `SimCityRedone_v1.1.ips` with Floating IPS or Rom Patcher JS
-3. Check the patched ROM is CRC32 `542FFA59` (1 MB) and play it in any SNES emulator
+3. Check the patched ROM is CRC32 `788B0E2B` (1 MB) and play it in any SNES emulator
 
 ## Changes
 
-- **v1.1**; fixed the flashing "no power" bolt on the new buildings (power plants never show it; Hospital, School and Bus Depot show it only when unpowered); Wind Farms and Gas Power count as power plants on City Overview and for the advisor
+- **v1.1**; Cheetah speed about 25% faster (the simulation runs from FastROM; other speeds and controls unchanged); fixed the third column vanishing after the year-end budget; fixed the flashing "no power" bolt on the new buildings; Wind Farms and Gas Power count as power plants on City Overview and for the advisor; the assessed city value includes the new buildings; the Hospital cross no longer pulses
 - **v1.0**; first release
 
 ## Good to know
