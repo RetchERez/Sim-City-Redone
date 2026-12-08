@@ -40,6 +40,12 @@ The cleaner the power, the more it costs per unit; Bus Depot and Hospital cost t
 
 <p align="center"><img src="images/01_title.png" width="256"> <img src="images/02_scenario_select.png" width="256"> <img src="images/07_menus_hidden.png" width="256"></p>
 
+## Screenshots
+
+<p align="center"><img src="images/g_03_bern_new_district.png" width="384"> <img src="images/g_04_build_bar.png" width="384"></p>
+<p align="center"><img src="images/g_05_detroit_civic_block.png" width="384"> <img src="images/g_06_rio_wind_farm.png" width="384"></p>
+<p align="center"><img src="images/g_07_tokyo.png" width="384"> <img src="images/g_08_metropolis.png" width="384"></p>
+
 ## Installation
 
 1. Get your own original ROM: SimCity (USA), headerless, CRC32 `8AEDD3A1` (remove a 512-byte copier header first if it has one)
