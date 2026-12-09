@@ -33,29 +33,29 @@ Also included: **Population & Land Value Increased v1.0**; population counts abo
 
 ## Stats
 
-```
-Tool        Cost        Size  Upkeep a year      Effect                           Range
-Bus Depot   $500        3x3   $100 Transit Fund  traffic about -40%               8 tiles
-Forest      $10 a tile  1x1   none               natural woods on bare land       -
-Terraform   $50 a tile  1x1   none               paints water, land or trees      -
-Wind Farm   $250        1x1   none               40 power, no pollution           -
-Hospital    $500        3x3   $100 Fire Fund     land value +8                    8 tiles
-School      $300        3x3   $50 Police Fund    crime about -20%; land value +4  12 / 6 tiles
-Gas Power   $2,000      3x3   none               400 power, light pollution       4 tiles
-Query       free        -     -                  shows LV, CR and PO of a tile    -
-```
-For comparison, Police and Fire stations cost $500 and $100 a year each; like them, the Bus Depot, Hospital and School follow their fund's funding level: full effect at 100%, half strength under 50%, no effect at 0%
+| Tool | Cost | Size | Upkeep a year | Effect | Range |
+|---|---|---|---|---|---|
+| Bus Depot | $500 | 3x3 | $100 Transit | Traffic -40% | 8 tiles |
+| Forest | $10 a tile | 1x1 | - | Natural woods | - |
+| Terraform | $50 a tile | 1x1 | - | Paints water, land or trees | - |
+| Wind Farm | $250 | 1x1 | - | 40 power, no pollution | - |
+| Hospital | $500 | 3x3 | $100 Fire | Land value +8 | 8 tiles |
+| School | $300 | 3x3 | $50 Police | Crime -20%; land value +4 within 6 tiles | 12 tiles |
+| Gas Power | $2,000 | 3x3 | - | 400 power, light pollution | 4 tiles |
+| Query | Free | - | - | Land value, crime, pollution | - |
+
+Bus Depot, Hospital and School follow their fund's funding level like Police and Fire stations ($500 and $100 a year each): full effect at 100%, half under 50%, none at 0%
 
 ## Balance
 
-```
-Plant       Cost     Power   Per unit   Pollution
-Nuclear    $5,000    2,000    $2.50     none (meltdown risk)
-Coal       $3,000      700    $4.29     heavy
-Gas Power  $2,000      400    $5.00     light
-Wind Farm    $250       40    $6.25     none
-```
-The cleaner the power, the more it costs per unit; Bus Depot and Hospital cost the same as a Police or Fire station, upkeep included, and School is cheaper and weaker than Police
+| Plant | Cost | Power | Cost per power | Pollution |
+|---|---|---|---|---|
+| Nuclear | $5,000 | 2,000 | $2.50 | None (meltdown risk) |
+| Coal | $3,000 | 700 | $4.29 | Heavy |
+| Gas Power | $2,000 | 400 | $5.00 | Light |
+| Wind Farm | $250 | 40 | $6.25 | None |
+
+Cleaner power costs more per unit of power
 
 <p align="center"><img src="images/02_scenario_select.png" width="384"> <img src="images/10_scenario_intro.png" width="384"></p>
 
