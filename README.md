@@ -1,6 +1,6 @@
 # Sim City Redone
 
-**Version 1.2** · SNES · By RetchERezzed
+**Version 1.3** · SNES · By RetchERezzed
 
 An expansion for SimCity (USA) that widens the build bar from two columns to three and adds eight new tools: new buildings, new power plants, land shaping and a tile query, while keeping the original simulation, scenarios, gifts, disasters, music and saves
 
@@ -64,11 +64,12 @@ The cleaner the power, the more it costs per unit; Bus Depot and Hospital cost t
 ## Installation
 
 1. Get your own original ROM: SimCity (USA), headerless, CRC32 `8AEDD3A1` (remove a 512-byte copier header first if it has one)
-2. Apply `SimCityRedone_v1.2.ips` with Floating IPS or Rom Patcher JS
+2. Apply `SimCityRedone_v1.3.ips` with Floating IPS or Rom Patcher JS
 3. Check the patched ROM is CRC32 `6E99F17C` (1 MB) and play it in any SNES emulator
 
 ## Changes
 
+- **v1.3**; fixed the patch file: Floating IPS and some other patchers made a short 543,690-byte ROM from the v1.0-v1.2 patches; the v1.3 patch gives the full 1,048,576-byte ROM (CRC32 6E99F17C) in every IPS patcher; the game is the same as v1.2
 - **v1.2**; new art for the Hospital, School, Bus Depot and Gas Power plant in the game's own style, built on the original Police station (red cross hospital, brown-roof schoolhouse, white-roof bus terminal with buses at the platform, gas plant with storage tanks and a bigger flickering flare); Bus Depot, Hospital and School now have yearly upkeep ($100 Transit, $100 Fire, $50 Police) and follow their fund's funding level; fixed the tool name under the build bar showing garbled text after the year-end budget
 - **v1.1**; Cheetah speed about 25% faster (the simulation runs from FastROM; other speeds and controls unchanged); fixed the third column vanishing after the year-end budget; fixed the flashing "no power" bolt on the new buildings; Wind Farms and Gas Power count as power plants on City Overview and for the advisor; the assessed city value includes the new buildings; the Hospital cross no longer pulses
 - **v1.0**; first release
