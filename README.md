@@ -7,7 +7,7 @@ Formerly Sim City Redone (v1.0 to v1.2)
 An expansion for SimCity (USA) that widens the build bar from two columns to three and adds eight new tools: new buildings, new power plants, land shaping and a tile query, while keeping the original simulation, scenarios, gifts, disasters, music and saves
 
 <p align="center"><img src="images/01_title.png" width="384"> <img src="images/03_new_district.png" width="384"></p>
-<p align="center"><img src="images/sim_city_expanded.gif" width="512"></p>
+<p align="center"><img src="images/sim_city_expanded.gif" width="512" height="442"></p>
 <p align="center"><img src="images/12_new_buildings_closeup.png" width="448"></p>
 
 ## Download
